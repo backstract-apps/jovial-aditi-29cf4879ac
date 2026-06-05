@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: jovial-aditi-29cf4879ac-srv
+  namespace: apps-release
+spec:
+  selector:
+    app: jovial-aditi-29cf4879ac
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
